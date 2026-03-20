@@ -1,0 +1,16 @@
+============================================================
+ RECOMMENDED php.ini SETTINGS FOR VIDEO UPLOADS
+ File location: C:\xampp\php\php.ini
+============================================================
+
+Find and change these values:
+
+upload_max_filesize = 200M
+post_max_size = 210M
+max_execution_time = 300
+max_input_time = 300
+memory_limit = 256M
+
+After saving, restart Apache in XAMPP Control Panel.
+
+============================================================
